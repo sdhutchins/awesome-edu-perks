@@ -513,6 +513,7 @@ These platforms verify student status and centralize student deals.
 - [ID.me](https://www.id.me/) — Used by Samsung, HP, and federal services for student and military verification
 - [SheerID](https://www.sheerid.com/) — Powers student verification for Spotify, Hulu, Adobe, Max, and others
 - [GitHub Student Developer Pack](https://education.github.com/pack) — Free access to premium tools and services for students
+- [Student Deals Lab](https://studentdealslab.com/) — Verified directory of college student discounts for AI tools, developer software, and cloud credits, with an interactive eligibility & savings checker
 
 ### References & Source Articles
 
