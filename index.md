@@ -50,6 +50,11 @@ Free access to IBM Cloud, Watson, SPSS, and blockchain tools.
 
 Free access to IntelliJ IDEA, PyCharm, WebStorm, and other JetBrains tools.
 
+### [Liite for Education](https://liite.co/education)
+
+60% off yearly Pro and Business plans for students and educators with a school
+email: build a portfolio, class page or club site.
+
 ### [MATLAB Student Version](https://www.mathworks.com/academia/students.html)
 
 Free or discounted access depending on your school's site license.
