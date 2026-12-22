@@ -63,6 +63,10 @@ $100 credit and free services with no credit card required.
 
 Eligible students and educators can get Office 365 Education free with a qualifying school email.
 
+### [Nail Excel for Students](https://nailexcel.com/free-excel-course-for-students)
+
+Free Pro plan for 12 months with a school email. Interactive Excel and accounting exercises in the browser, no card required.
+
 ### [Notion for Education](https://www.notion.com/product/notion-for-education)
 
 Free Notion Plus for eligible students and educators.
