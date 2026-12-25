@@ -102,6 +102,12 @@ Free academic access to Tableau tools, including student options for Tableau Des
 
 $10.99 for 6 months of Ulysses across Mac, iPad, and iPhone, renewable while enrolled.
 
+### [GradeCalculator.top](https://gradecalculator.top/)
+
+- **What you get:** Free, zero-cookie suite of 26 client-side grade, final exam, weighted grade, and college GPA calculators—including 8 official university GPA rule sets verified against registrar scales (UC, UT Austin, ASU, UF, Purdue, UW-Madison, Rutgers, Oakland).
+- **Eligibility:** Free for all high school, college, and graduate students (no sign-up or `.edu` login required).
+
+
 ## Entertainment (Music, Video & Streaming)
 
 ### [Amazon Prime for Young Adults](https://www.amazon.com/Amazon-Student/b?ie=UTF8&node=668781011)
